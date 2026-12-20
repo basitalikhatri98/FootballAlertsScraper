@@ -1,8 +1,8 @@
-# Windows release 1.5.1
+# Windows release 1.6.0
 
 ## New PC setup
 
-1. Download FootballAlerts-Setup-1.5.1.exe from the trusted release location. Compare its PowerShell Get-FileHash SHA256 result with SHA256SUMS.txt.
+1. Download FootballAlerts-Setup-1.6.0.exe from the trusted release location. Compare its PowerShell Get-FileHash SHA256 result with SHA256SUMS.txt.
 2. Double-click Setup. It installs for your Windows account without administrator rights and creates Desktop and Start menu shortcuts. Python is not required.
 3. Choose Alerts only on the welcome screen, or configure Watch. Change starter team/competition follows in Following.
 4. For Watch, open Login, paste your own complete IPTV playlist URL and Save securely. Username/password in the URL are read automatically; URL source is selected.
@@ -35,7 +35,7 @@ Missing artwork: verified team/league images cache locally; initials remain wher
 
 ## Release notes and distribution
 
-1.5.1 adds per-user Setup/uninstall, verified payload checksums, private-data packaging checks, first-run welcome with Alerts-only choice, saved-provider status, explicit edit/show/copy controls, login parsing, VLC validation and a VLC shortcut on match toasts when a playlist is prepared. Full offline help is in Settings.
+1.6.0 adds per-user Setup/uninstall, verified payload checksums, private-data packaging checks, first-run welcome with Alerts-only choice, saved-provider status, explicit edit/show/copy controls, login parsing, VLC validation and a VLC shortcut on match toasts when a playlist is prepared. Full offline help is in Settings.
 
 This build is unsigned; Windows may show Unknown publisher or SmartScreen. Verify the source and checksum. Code signing requires a publisher certificate. Windows x64 is the packaged target. External scraping sources and providers can change. Automatic checks and quiet installation are enabled by default. Updates come from GitHub Releases at basitalikhatri98/FootballAlertsScraper. The app checks after startup and periodically while running; internet and automatic updates must be enabled. Source pushes alone do not update installed apps.
 
